@@ -1,0 +1,6 @@
+{
+  "name": "Management Ayam Pro",
+  "description": "Platform Manajemen Peternakan Ayam Modern dan Marketplace Hasil Ternak Terintegrasi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
